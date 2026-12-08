@@ -7,829 +7,100 @@
     <meta name="robots" content="index, follow">
     <meta name="author" content="Swift Miller LLC">
 
-    <link rel="canonical" href="https://swiftmiller.com">
+    <link rel="canonical" href="https://swiftmiller.com/">
     <link rel="icon" href="/favicon.ico" type="image/x-icon">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
     <link rel="manifest" href="/site.webmanifest">
 
-    <title>Swift Miller LLC - Digital Business Solutions</title>
-    <meta name="description" content="From software development to SEO and media relations, Swift Miller helps businesses thrive in the digital world.">
-    <meta name="keywords" content="Swift Miller, software development, SEO, media relations, digital marketing, business growth">
+    <title>Swift Miller LLC | Web Development, SEO &amp; Digital Marketing</title>
+    <meta name="description" content="Swift Miller LLC provides custom software development, web development and hosting, SEO, media relations, digital marketing and business consulting.">
+
     
-    <meta property="og:title" content="Swift Miller LLC - Digital Business Solutions">
-    <meta property="og:description" content="From software development to SEO and media relations, Swift Miller helps businesses thrive in the digital world.">
+    <meta property="og:title" content="Swift Miller LLC | Web Development, SEO &amp; Digital Marketing">
+    <meta property="og:description" content="Swift Miller LLC provides custom software development, web development and hosting, SEO, media relations, digital marketing and business consulting.">
     <meta property="og:image" content="https://swiftmiller.com/swiftmiller-full-logo.jpg">
-    <meta property="og:url" content="https://swiftmiller.com">
+    <meta property="og:url" content="https://swiftmiller.com/">
     <meta property="og:type" content="website">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Swift Miller LLC - Digital Business Solutions">
-    <meta name="twitter:description" content="From software development to SEO and media relations, Swift Miller helps businesses thrive in the digital world.">
+    <meta name="twitter:title" content="Swift Miller LLC | Web Development, SEO &amp; Digital Marketing">
+    <meta name="twitter:description" content="Swift Miller LLC provides custom software development, web development and hosting, SEO, media relations, digital marketing and business consulting.">
     <meta name="twitter:image" content="https://swiftmiller.com/swiftmiller-full-logo.jpg">
 
-    <style>
-      :root {
-        --primary-color: #ae2729;
-        --secondary-color: #171717;
-        --background-light: #f0f8ff;
-        --background-dark: #cecece;
-        --text-color: #333333;
-        --spacing-sm: 1rem;
-        --spacing-md: 2rem;
-        --spacing-lg: 4rem;
-        --border-radius: 5px;
-        --transition-speed: 0.3s;
-      }
-
-      * {
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
-      }
-
-      html {
-        scroll-behavior: smooth;
-        font-size: 16px;
-      }
-
-      body {
-        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        line-height: 1.6;
-        color: var(--text-color);
-        background: linear-gradient(135deg, var(--background-light), var(--background-dark));
-        min-height: 100vh;
-      }
-
-      .container {
-        width: 100%;
-        max-width: 1200px;
-        margin: 0 auto;
-        padding: 0 var(--spacing-sm);
-      }
-
-      /* Header Styles */
-      header {
-        background-color: rgba(255, 255, 255, 0.9);
-        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-        position: fixed;
-        top: 0;
-        left: 0;
-        right: 0;
-        z-index: 1000;
-        transition: all var(--transition-speed) ease;
-      }
-
-      .header-container {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 1rem var(--spacing-sm);
-      }
-
-      .logo {
-        font-size: 1.8rem;
-        font-weight: 700;
-        color: var(--primary-color);
-        text-decoration: none;
-        transition: all var(--transition-speed) ease;
-      }
-
-      .logo:hover {
-        opacity: 0.8;
-      }
-
-      .nav-toggle {
-        display: none;
-        background: none;
-        border: none;
-        cursor: pointer;
-        padding: 0.5rem;
-      }
-
-      .nav-toggle span {
-        display: block;
-        width: 25px;
-        height: 3px;
-        background-color: var(--secondary-color);
-        margin: 5px 0;
-        transition: all var(--transition-speed) ease;
-      }
-
-      .nav-toggle span.active:nth-child(1) {
-        transform: rotate(45deg) translate(5px, 5px);
-      }
-
-      .nav-toggle span.active:nth-child(2) {
-        opacity: 0;
-      }
-
-      .nav-toggle span.active:nth-child(3) {
-        transform: rotate(-45deg) translate(5px, -5px);
-      }
-
-      nav ul {
-        display: flex;
-        list-style: none;
-      }
-
-      nav ul li {
-        margin-left: var(--spacing-sm);
-      }
-
-      nav ul li a {
-        color: var(--secondary-color);
-        text-decoration: none;
-        padding: 0.5rem;
-        font-weight: 500;
-        transition: all var(--transition-speed) ease;
-        position: relative;
-      }
-
-      nav ul li a::after {
-        content: '';
-        position: absolute;
-        width: 0;
-        height: 2px;
-        bottom: 0;
-        left: 0;
-        background-color: var(--primary-color);
-        transition: width var(--transition-speed) ease;
-      }
-
-      nav ul li a:hover::after {
-        width: 100%;
-      }
-
-      nav ul li a:hover {
-        color: var(--primary-color);
-      }
-
-      /* Hero Section */
-      .hero {
-        height: 100vh;
-        display: flex;
-        align-items: center;
-        background: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)), url('/api/placeholder/1200/800') no-repeat center center/cover;
-        text-align: center;
-      }
-
-      .hero-content {
-        max-width: 800px;
-        margin: 0 auto;
-        padding: var(--spacing-lg) var(--spacing-sm);
-      }
-
-      .title {
-        font-size: clamp(2.5rem, 8vw, 4.5rem);
-        font-weight: 700;
-        color: var(--primary-color);
-        margin-bottom: var(--spacing-sm);
-        line-height: 1.2;
-      }
-
-      .subtitle {
-        font-size: clamp(1rem, 4vw, 1.5rem);
-        color: var(--secondary-color);
-        margin-bottom: var(--spacing-md);
-        font-weight: 400;
-      }
-
-      .btn {
-        display: inline-block;
-        background-color: var(--primary-color);
-        color: white;
-        padding: 0.8rem 2rem;
-        border-radius: var(--border-radius);
-        text-decoration: none;
-        font-weight: 600;
-        transition: all var(--transition-speed) ease;
-        text-transform: uppercase;
-        letter-spacing: 1px;
-        margin: 0.5rem;
-        border: none;
-        cursor: pointer;
-      }
-
-      .btn:hover {
-        background-color: #8e2123;
-        transform: translateY(-2px);
-        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-      }
-
-      .btn-outline {
-        background-color: transparent;
-        border: 2px solid var(--primary-color);
-        color: var(--primary-color);
-      }
-
-      .btn-outline:hover {
-        background-color: var(--primary-color);
-        color: white;
-      }
-
-      /* Services Section */
-      .section {
-        padding: var(--spacing-lg) 0;
-      }
-
-      .section-header {
-        text-align: center;
-        margin-bottom: var(--spacing-lg);
-      }
-
-      .section-title {
-        font-size: 2.5rem;
-        color: var(--secondary-color);
-        margin-bottom: var(--spacing-sm);
-        position: relative;
-        display: inline-block;
-      }
-
-      .section-title::after {
-        content: '';
-        position: absolute;
-        bottom: -10px;
-        left: 50%;
-        transform: translateX(-50%);
-        width: 80px;
-        height: 4px;
-        background-color: var(--primary-color);
-      }
-
-      .section-subtitle {
-        font-size: 1.2rem;
-        color: #666;
-        max-width: 700px;
-        margin: 0 auto;
-      }
-
-      .services-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-        gap: var(--spacing-md);
-      }
-
-      .service-card {
-        background-color: white;
-        border-radius: var(--border-radius);
-        padding: var(--spacing-md);
-        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-        transition: all var(--transition-speed) ease;
-        text-align: center;
-        height: 100%;
-        display: flex;
-        flex-direction: column;
-      }
-
-      .service-card:hover {
-        transform: translateY(-5px);
-        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
-      }
-
-      .service-icon {
-        font-size: 3rem;
-        color: var(--primary-color);
-        margin-bottom: var(--spacing-sm);
-      }
-
-      .service-title {
-        font-size: 1.5rem;
-        margin-bottom: var(--spacing-sm);
-        color: var(--secondary-color);
-      }
-
-      /* About Section */
-      .about {
-        background-color: rgba(255, 255, 255, 0.9);
-        padding: var(--spacing-lg) 0;
-      }
-
-      .about-container {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        gap: var(--spacing-lg);
-      }
-
-      .about-content {
-        flex: 1;
-        min-width: 300px;
-      }
-
-      .about-image {
-        flex: 1;
-        min-width: 300px;
-        text-align: center;
-      }
-
-      .about-image img {
-        max-width: 100%;
-        border-radius: var(--border-radius);
-        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-      }
-
-      /* Contact Section */
-      .contact {
-        background-color: var(--secondary-color);
-        color: white;
-        padding: var(--spacing-lg) 0;
-      }
-
-      .contact-title {
-        color: white;
-      }
-
-      .contact-title::after {
-        background-color: white;
-      }
-
-      .contact-form {
-        max-width: 600px;
-        margin: 0 auto;
-      }
-
-      .form-group {
-        margin-bottom: var(--spacing-sm);
-      }
-
-      .form-control {
-        width: 100%;
-        padding: 1rem;
-        border: none;
-        border-radius: var(--border-radius);
-        font-family: inherit;
-        font-size: 1rem;
-      }
-
-      textarea.form-control {
-        min-height: 150px;
-        resize: vertical;
-      }
-
-      .contact-info {
-        text-align: center;
-        margin-top: var(--spacing-md);
-      }
-
-      .contact-item {
-        margin-bottom: var(--spacing-sm);
-      }
-
-      .contact-item a {
-        color: white;
-        text-decoration: none;
-        transition: color var(--transition-speed) ease;
-      }
-
-      .contact-item a:hover {
-        color: var(--primary-color);
-      }
-
-      .form-status {
-        padding: 1rem;
-        margin-top: 1rem;
-        border-radius: var(--border-radius);
-        text-align: center;
-        display: none;
-      }
-
-      .form-status.success {
-        background-color: rgba(76, 175, 80, 0.2);
-        color: #4CAF50;
-        border: 1px solid #4CAF50;
-      }
-
-      .form-status.error {
-        background-color: rgba(244, 67, 54, 0.2);
-        color: #F44336;
-        border: 1px solid #F44336;
-      }
-
-      /* Footer */
-      footer {
-        background-color: #111;
-        color: white;
-        padding: var(--spacing-md) 0;
-        text-align: center;
-      }
-
-      .footer-content {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-      }
-
-      .social-links {
-        display: flex;
-        gap: 1rem;
-        margin-bottom: var(--spacing-sm);
-      }
-
-      .social-link {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        width: 40px;
-        height: 40px;
-        background-color: rgba(255, 255, 255, 0.1);
-        border-radius: 50%;
-        color: white;
-        text-decoration: none;
-        transition: all var(--transition-speed) ease;
-      }
-
-      .social-link:hover {
-        background-color: var(--primary-color);
-        transform: translateY(-3px);
-      }
-
-      .copyright {
-        margin-top: var(--spacing-sm);
-        font-size: 0.9rem;
-        color: #aaa;
-      }
-
-      /* Responsive Design */
-      @media (max-width: 768px) {
-        .nav-toggle {
-          display: block;
-        }
-
-        nav {
-          position: absolute;
-          top: 100%;
-          left: 0;
-          right: 0;
-          background-color: white;
-          box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
-          clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
-          transition: all var(--transition-speed) ease;
-          overflow: hidden;
-        }
-
-        nav.active {
-          clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
-        }
-
-        nav ul {
-          flex-direction: column;
-          padding: var(--spacing-sm) 0;
-        }
-
-        nav ul li {
-          margin: 0;
-          text-align: center;
-        }
-
-        nav ul li a {
-          display: block;
-          padding: 0.8rem;
-        }
-
-        .hero {
-          height: auto;
-          min-height: 100vh;
-        }
-
-        .hero-content {
-          padding-top: 6rem;
-        }
-
-        .about-container {
-          flex-direction: column;
-        }
-
-        .about-image {
-          order: -1;
-        }
-      }
-
-      /* Animation */
-      @keyframes fadeInUp {
-        from {
-          opacity: 0;
-          transform: translateY(20px);
-        }
-        to {
-          opacity: 1;
-          transform: translateY(0);
-        }
-      }
-
-      .animate {
-        opacity: 0;
-        animation: fadeInUp 0.6s ease-out forwards;
-      }
-
-      .delay-1 {
-        animation-delay: 0.2s;
-      }
-
-      .delay-2 {
-        animation-delay: 0.4s;
-      }
-
-      .delay-3 {
-        animation-delay: 0.6s;
-      }
-    </style>
-  </head>
-  <body>
-    <!-- Header Section -->
-    <header>
-      <div class="container header-container">
-        <a href="#home" class="logo">Swift Miller</a>
-        <button class="nav-toggle" aria-label="Toggle Navigation">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-        <nav>
-          <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </nav>
-      </div>
-    </header>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-      <div class="container hero-content">
-        <h1 class="title animate">Swift Miller LLC</h1>
-        <p class="subtitle animate delay-1">Helping businesses thrive in the digital world with innovative solutions</p>
-        <div class="animate delay-2">
-          <a href="#services" class="btn">Our Services</a>
-          <a href="#contact" class="btn btn-outline">Get In Touch</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Services Section -->
-    <section id="services" class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Our Services</h2>
-          <p class="section-subtitle">We offer a comprehensive range of digital solutions to help your business grow and succeed in today's competitive landscape.</p>
-        </div>
-        <div class="services-grid">
-          <div class="service-card">
-            <div class="service-icon">💻</div>
-            <h3 class="service-title">Software Development</h3>
-            <p>Custom software solutions tailored to your unique business needs. From web applications to mobile apps, we deliver high-quality, scalable software.</p>
-          </div>
-          <div class="service-card">
-            <div class="service-icon">🔍</div>
-            <h3 class="service-title">SEO Optimization</h3>
-            <p>Improve your online visibility and drive organic traffic with our data-driven SEO strategies designed to boost your search engine rankings.</p>
-          </div>
-          <div class="service-card">
-            <div class="service-icon">📱</div>
-            <h3 class="service-title">Media Relations</h3>
-            <p>Build and maintain a positive brand image with our comprehensive media relations services, connecting you with the right audiences.</p>
-          </div>
-          <div class="service-card">
-            <div class="service-icon">📊</div>
-            <h3 class="service-title">Digital Marketing</h3>
-            <p>Reach your target audience and achieve your business goals with our strategic digital marketing campaigns and analytics-driven approach.</p>
-          </div>
-          <!-- Web Development and Hosting -->
-          <div class="service-card">
-            <div class="service-icon">🌐</div>
-            <h3 class="service-title">Web Development & Hosting</h3>
-            <p>Expert web development services combined with reliable hosting solutions. Whether you need a new website or server management, we provide robust solutions to enhance your online presence.</p>
-          </div>
-          <!-- Consulting -->
-          <div class="service-card">
-            <div class="service-icon">🧠</div>
-            <h3 class="service-title">Consulting</h3>
-            <p>We provide expert business consulting services to help you solve complex challenges, optimize operations, and create strategies for sustainable growth.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-      <div class="container about-container">
-        <div class="about-content">
-          <h2 class="section-title">About Swift Miller</h2>
-          <p>Founded with a passion for digital innovation, Swift Miller LLC has been helping businesses transform their digital presence since our inception. We combine technical expertise with creative thinking to deliver solutions that drive real results.</p>
-          <br>
-          <p>Our team of experienced professionals is dedicated to understanding your unique challenges and goals, working closely with you to implement strategies that help your business thrive in an increasingly digital world.</p>
-          <br>
-          <p>At Swift Miller, we believe in building long-term partnerships with our clients, providing ongoing support and continuously adapting our approaches to keep you ahead of the competition.</p>
-        </div>
-        <div class="about-image">
-          <img src="SwiftMiller-logo.jpg" alt="Swift Miller" />
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title contact-title">Get In Touch</h2>
-          <p class="section-subtitle">Have a project in mind or want to learn more about our services? We'd love to hear from you!</p>
-        </div>
-        <!-- <div class="contact-form">
-          Added proper action attribute with HTTPS
-          <form id="contactForm" method="POST" action="https://formspree.io/f/your-formspree-id" autocomplete="on">
-            <div class="form-group">
-              <input type="text" name="name" class="form-control" placeholder="Your Name" required>
-            </div>
-            <div class="form-group">
-              <input type="email" name="email" class="form-control" placeholder="Your Email" required>
-            </div>
-            <div class="form-group">
-              <input type="text" name="subject" class="form-control" placeholder="Subject">
-            </div>
-            <div class="form-group">
-              <textarea name="message" class="form-control" placeholder="Your Message" required></textarea>
-            </div>
-            <button type="submit" class="btn">Send Message</button>
-            Added form status message container
-            <div id="formStatus" class="form-status"></div>
-          </form>
-        </div> -->
-        <div class="contact-info">
-          <div class="contact-item">
-            <p>Email: <a href="mailto:contact@swiftmiller.com">contact@swiftmiller.com</a></p>
-          </div>
-          <!-- Phone number commented out - keeping this commented out as in original -->
-          <!-- <div class="contact-item">
-            <p>Phone: <a href="tel:+12345678901">(123) 456-7890</a></p>
-          </div> -->
-        </div>
-      </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-      <div class="container footer-content">
-        <div class="social-links">
-          <a href="https://www.linkedin.com/company/swift-miller-llc" class="social-link" aria-label="LinkedIn">in</a>
-          <!-- Social links commented out - keeping this commented out as in original -->
-          <!-- <a href="#" class="social-link" aria-label="Twitter">X</a>
-          <a href="#" class="social-link" aria-label="Facebook">f</a> -->
-        </div>
-        <p class="copyright">© <span id="current-year"></span> Swift Miller LLC. All Rights Reserved.</p>
-      </div>
-    </footer>
-
-    <script>
-      // Get the current year
-      document.getElementById('current-year').textContent = new Date().getFullYear();
-      
-      // Mobile Navigation Toggle
-      const navToggle = document.querySelector('.nav-toggle');
-      const nav = document.querySelector('nav');
-      
-      navToggle.addEventListener('click', function() {
-        nav.classList.toggle('active');
-        
-        // Toggle hamburger to X
-        const spans = this.querySelectorAll('span');
-        spans.forEach(span => span.classList.toggle('active'));
-      });
-      
-      // Smooth scrolling for anchor links
-      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function(e) {
-          e.preventDefault();
-          
-          if (nav.classList.contains('active')) {
-            nav.classList.remove('active');
-          }
-          
-          const target = document.querySelector(this.getAttribute('href'));
-          if (target) {
-            window.scrollTo({
-              top: target.offsetTop - 70,
-              behavior: 'smooth'
-            });
-          }
-        });
-      });
-      
-      // Enhanced form submission with proper validation and feedback
-      const contactForm = document.getElementById('contactForm');
-      const formStatus = document.getElementById('formStatus');
-      
-      if (contactForm) {
-        contactForm.addEventListener('submit', function(e) {
-          e.preventDefault();
-          
-          // Basic form validation
-          const formInputs = contactForm.querySelectorAll('input, textarea');
-          let isValid = true;
-          
-          formInputs.forEach(input => {
-            if (input.hasAttribute('required') && !input.value.trim()) {
-              isValid = false;
-              input.style.borderColor = '#F44336';
-            } else {
-              input.style.borderColor = '';
-            }
-            
-            // Email validation
-            if (input.type === 'email' && input.value.trim()) {
-              const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-              if (!emailPattern.test(input.value.trim())) {
-                isValid = false;
-                input.style.borderColor = '#F44336';
-              }
-            }
-          });
-          
-          if (!isValid) {
-            formStatus.className = 'form-status error';
-            formStatus.textContent = 'Please fill in all required fields correctly.';
-            formStatus.style.display = 'block';
-            return;
-          }
-          
-          // If using Formspree, uncomment the following code and add your Formspree ID in the form action
-          // const form = event.target;
-          // const formData = new FormData(form);
-          // const xhr = new XMLHttpRequest();
-          // xhr.open('POST', form.action);
-          // xhr.setRequestHeader('Accept', 'application/json');
-          // xhr.onreadystatechange = function() {
-          //   if (xhr.readyState !== XMLHttpRequest.DONE) return;
-          //   if (xhr.status === 200) {
-          //     form.reset();
-          //     formStatus.className = 'form-status success';
-          //     formStatus.textContent = 'Thank you for your message! We will get back to you soon.';
-          //   } else {
-          //     formStatus.className = 'form-status error';
-          //     formStatus.textContent = 'Oops! There was a problem sending your message. Please try again later.';
-          //   }
-          //   formStatus.style.display = 'block';
-          // };
-          // xhr.send(formData);
-          
-          // Demonstration success for this example (replace with actual form submission)
-          contactForm.reset();
-          formStatus.className = 'form-status success';
-          formStatus.textContent = 'Thank you for your message! We will get back to you soon.';
-          formStatus.style.display = 'block';
-          
-          // Hide the success message after 5 seconds
-          setTimeout(() => {
-            formStatus.style.display = 'none';
-          }, 5000);
-        });
-      }
-      
-      // Header scroll effect
-      window.addEventListener('scroll', function() {
-        const header = document.querySelector('header');
-        if (window.scrollY > 100) {
-          header.style.backgroundColor = 'rgba(255, 255, 255, 0.98)';
-          header.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.1)';
-        } else {
-          header.style.backgroundColor = 'rgba(255, 255, 255, 0.9)';
-          header.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
-        }
-      });
-      
-      // Improved animation for elements when they come into view
-      const animateOnScroll = () => {
-        const elements = document.querySelectorAll('.section-title, .service-card, .about-content p, .about-image');
-        
-        elements.forEach(element => {
-          const elementTop = element.getBoundingClientRect().top;
-          const windowHeight = window.innerHeight;
-          
-          if (elementTop < windowHeight - 100) {
-            element.classList.add('animate');
-          }
-        });
-      };
-      
-      // Initial animation check
-      window.addEventListener('DOMContentLoaded', animateOnScroll);
-      
-      // Animation on scroll
-      window.addEventListener('scroll', animateOnScroll);
-      
-      // Handle form input focus effects
-      const formControls = document.querySelectorAll('.form-control');
-      formControls.forEach(input => {
-        input.addEventListener('focus', () => {
-          input.style.boxShadow = '0 0 0 2px rgba(174, 39, 41, 0.2)';
-        });
-        
-        input.addEventListener('blur', () => {
-          input.style.boxShadow = 'none';
-        });
-      });
-    </script>
-  </body>
+    <meta name="theme-color" content="#faf9f7">
+<style>
+:root{--ink:#171717;--muted:#595957;--paper:#faf9f7;--white:#fff;--line:#e3e1dd;--red:#ae2729;--red-dark:#8e2123;--radius:20px;--max:1180px}
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}img{max-width:100%;height:auto}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.12;letter-spacing:-.045em}p{color:var(--muted)}a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:5px}.wrap{width:min(var(--max),calc(100% - 48px));margin-inline:auto}.skip{position:absolute;top:-100px;left:16px;background:white;padding:12px;z-index:100}.skip:focus{top:12px}
+header{position:sticky;top:0;z-index:20;background:rgba(250,249,247,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}.header-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:inline-flex;align-items:center;gap:10px;font-weight:750;letter-spacing:-.05em;font-size:23px;white-space:nowrap}.brand-dot{width:11px;height:11px;background:var(--red);border-radius:3px;transform:rotate(-12deg)}nav{display:flex;align-items:center;gap:32px}nav a{font-size:14px;font-weight:600}nav a:not(.button):hover{color:var(--red)}.button{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:14px 23px;border:1px solid transparent;border-radius:9px;background:var(--red);color:white;font-weight:650;line-height:1.4;transition:background .18s,transform .18s}.button:hover{background:var(--red-dark);transform:translateY(-2px)}.button.secondary{background:transparent;color:var(--ink);border-color:#c9c6c0}.button.secondary:hover{background:#eeece8}.button.small{padding:10px 17px}.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:9px 12px;color:var(--ink);cursor:pointer}
+.hero{padding:clamp(75px,10vw,145px) 0 78px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.13fr .87fr;gap:clamp(30px,6vw,90px);align-items:center}.eyebrow{display:flex;align-items:center;gap:9px;font-size:12px;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:24px}.eyebrow::before{content:"";width:22px;height:2px;background:currentColor}.hero h1{font-size:clamp(44px,6.4vw,88px);font-weight:720;line-height:1.01;letter-spacing:-.065em;max-width:780px}.hero h1 span{color:var(--red)}.hero p{font-size:clamp(17px,1.6vw,20px);max-width:540px;margin:26px 0 32px}.actions{display:flex;gap:12px;flex-wrap:wrap}.hero-art{position:relative;min-height:395px;aspect-ratio:1.06;display:grid;place-items:center;border-radius:26px;overflow:hidden;background:#201d1d;color:white;border:1px solid #393030}.hero-art::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 75% 25%,#a42b2c55,transparent 55%),linear-gradient(#ffffff0c 1px,transparent 1px),linear-gradient(90deg,#ffffff0c 1px,transparent 1px);background-size:auto,32px 32px,32px 32px}.hero-art svg{width:94%;height:auto;position:relative}
+.capabilities{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0}.capabilities .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.capabilities span{font-size:12px;color:var(--muted);font-weight:650;letter-spacing:.08em;text-transform:uppercase}.capabilities span:not(:first-child)::before{content:" / ";color:var(--red);margin-right:10px}
+section.block{padding:clamp(70px,9vw,120px) 0}.section-intro{display:grid;grid-template-columns:1fr .7fr;align-items:end;gap:40px;margin-bottom:44px}.section-intro h2,.about h2,.contact h2{font-size:clamp(36px,4.3vw,61px);font-weight:700;max-width:720px}.section-intro p{font-size:17px;max-width:430px}.services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.service{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:30px;min-height:245px;transition:border-color .2s,transform .2s}.service:hover{border-color:#ba8b88;transform:translateY(-3px)}.service-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px}.service-top svg{width:43px;height:43px;padding:10px;border-radius:12px;background:#f9ecea;color:var(--red)}.service-top span{color:#77716e;font-size:12px;font-weight:600}.service h3{font-size:23px;margin-bottom:12px;letter-spacing:-.035em}.service p{font-size:15px}
+.about{background:#eeece8;border-block:1px solid var(--line)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,7vw,90px);align-items:start}.about-copy>p{font-size:17px;margin-bottom:20px}.principles{margin:28px 0 0;padding:0;list-style:none;border-top:1px solid #d5d1cb}.principles li{display:flex;align-items:center;gap:12px;border-bottom:1px solid #d5d1cb;padding:14px 0;font-weight:600}.principles li::before{content:"";width:7px;height:7px;background:var(--red);border-radius:50%}
+.contact{padding:clamp(65px,8vw,105px) 0}.contact-panel{background:#201d1d;color:white;border-radius:26px;padding:clamp(30px,6vw,76px);display:grid;grid-template-columns:1fr .65fr;gap:36px;align-items:center}.contact .eyebrow{color:#f3aaa3}.contact p{color:#d5cfcc;font-size:17px;margin-top:18px;max-width:490px}.contact-actions{display:flex;flex-direction:column;align-items:flex-start;gap:14px}.contact .button{background:#b62d30}.contact .button:hover{background:#982124}.contact-email{color:#f2e9e7;font-size:16px;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:4px}.contact a:focus-visible{outline-color:#fff}
+footer{border-top:1px solid var(--line);padding:30px 0}.footer-grid{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}footer p,footer a:not(.brand){font-size:13px;color:var(--muted)}footer a:hover{color:var(--red)}footer .brand{font-size:19px}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr 1fr;gap:28px}.hero-art{min-height:300px}.services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section-intro{grid-template-columns:1fr;gap:18px}.contact-panel{grid-template-columns:1fr}.hero h1{font-size:clamp(42px,6.8vw,70px)}}@media(max-width:680px){.wrap{width:calc(100% - 36px)}.header-inner{min-height:66px;flex-wrap:wrap}.menu-toggle{display:block}nav{width:100%;flex-direction:column;align-items:stretch;gap:0;padding-bottom:15px}nav a:not(.button){padding:12px 4px}nav .button{margin-top:6px}html.js nav:not(.open){display:none}.hero{padding:62px 0 44px}.hero-grid,.about-grid{grid-template-columns:1fr}.hero-art{min-height:0;aspect-ratio:1.22}.hero h1{font-size:clamp(42px,10.5vw,66px)}.hero p{margin:20px 0 26px}.services-grid{grid-template-columns:1fr}.service{min-height:0;padding:24px}.capabilities .wrap{display:grid;grid-template-columns:1fr 1fr;gap:8px}.capabilities span:not(:first-child)::before{content:none}.section-intro{margin-bottom:28px}.contact-panel{border-radius:18px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://swiftmiller.com/#organization",
+      "name": "Swift Miller LLC",
+      "url": "https://swiftmiller.com/",
+      "logo": "https://swiftmiller.com/android-chrome-512x512.png",
+      "email": "contact@swiftmiller.com",
+      "sameAs": [
+        "https://www.linkedin.com/company/swift-miller-llc"
+      ],
+      "description": "Swift Miller LLC provides custom software development, web development and hosting, SEO, media relations, digital marketing and business consulting."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://swiftmiller.com/#website",
+      "url": "https://swiftmiller.com/",
+      "name": "Swift Miller",
+      "publisher": {
+        "@id": "https://swiftmiller.com/#organization"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap header-inner"><a class="brand" href="#home" aria-label="Swift Miller home"><span class="brand-dot" aria-hidden="true"></span>Swift Miller</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" aria-label="Main navigation"><a href="#services">Services</a><a href="#about">About</a><a class="button small" href="#contact">Let's talk <span aria-hidden="true">↗</span></a></nav></div></header>
+<main id="main">
+<section id="home" class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">Swift Miller LLC · Digital solutions</div><h1>Build better.<br>Grow <span>smarter.</span></h1><p>Custom software, web development, SEO and media relations — practical digital solutions for businesses ready to move forward.</p><div class="actions"><a class="button" href="#contact">Start a conversation <span aria-hidden="true">↗</span></a><a class="button secondary" href="#services">Explore services <span aria-hidden="true">↓</span></a></div></div><div class="hero-art" aria-hidden="true"><svg viewBox="0 0 420 330" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="panel" x1="55" y1="40" x2="345" y2="290" gradientUnits="userSpaceOnUse"><stop stop-color="#383030"/><stop offset="1" stop-color="#252222"/></linearGradient><linearGradient id="accent" x1="40" y1="240" x2="365" y2="70" gradientUnits="userSpaceOnUse"><stop stop-color="#9d292c"/><stop offset="1" stop-color="#f1a39b"/></linearGradient><filter id="panel-shadow" x="-30%" y="-35%" width="160%" height="180%"><feDropShadow dx="0" dy="12" stdDeviation="13" flood-color="#0c0808" flood-opacity=".45"/></filter></defs>
+<g stroke="#d7b8b2" stroke-opacity=".25" stroke-dasharray="3 6"><path d="M25 113h370M25 242h370M107 25v280M320 25v280"/></g>
+<g filter="url(#panel-shadow)"><rect x="58" y="43" width="270" height="190" rx="15" fill="url(#panel)" stroke="#66504d"/><path d="M58 75h270" stroke="#66504d"/><circle cx="75" cy="59" r="3" fill="#e58b84"/><circle cx="86" cy="59" r="3" fill="#82716d"/><circle cx="97" cy="59" r="3" fill="#82716d"/><rect x="151" y="55" width="85" height="7" rx="3.5" fill="#62514e"/><rect x="72" y="90" width="242" height="60" rx="8" fill="#292525"/><rect x="84" y="102" width="102" height="8" rx="4" fill="#e0ceca"/><rect x="84" y="118" width="65" height="5" rx="2.5" fill="#93817c"/><rect x="84" y="131" width="46" height="8" rx="4" fill="#bc4848"/><rect x="214" y="99" width="86" height="42" rx="6" fill="#49302f"/><g stroke="#e59b91" stroke-width="1.5" stroke-linecap="round"><path d="M231 126l11-12 11 12m16-12 11 12-11 12m-6-28-6 20"/></g><rect x="72" y="160" width="76" height="58" rx="8" fill="#292525" stroke="#554644"/><rect x="155" y="160" width="76" height="58" rx="8" fill="#292525" stroke="#554644"/><rect x="238" y="160" width="76" height="58" rx="8" fill="#292525" stroke="#554644"/><g fill="#8e7772"><rect x="82" y="188" width="49" height="5" rx="2.5"/><rect x="82" y="200" width="34" height="4" rx="2"/><rect x="165" y="188" width="49" height="5" rx="2.5"/><rect x="165" y="200" width="34" height="4" rx="2"/><rect x="248" y="188" width="49" height="5" rx="2.5"/><rect x="248" y="200" width="34" height="4" rx="2"/></g><g fill="#d77c74"><circle cx="87" cy="173" r="4"/><circle cx="170" cy="173" r="4"/><circle cx="253" cy="173" r="4"/></g></g>
+<g filter="url(#panel-shadow)"><rect x="235" y="187" width="151" height="110" rx="14" fill="#302929" stroke="#80615c"/><circle cx="252" cy="204" r="4" fill="#e59b91"/><rect x="263" y="201" width="66" height="6" rx="3" fill="#bda6a1"/><path d="M249 222h123M249 244h123M249 266h123M249 283h123" stroke="#67504c" stroke-opacity=".65"/><path d="M250 274l22-13 16 5 24-23 18 6 36-25" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="366" cy="224" r="4.5" fill="#f1a39b"/></g>
+<g filter="url(#panel-shadow)"><rect x="29" y="229" width="145" height="62" rx="13" fill="#352b2b" stroke="#80615c"/><rect x="42" y="242" width="34" height="34" rx="9" fill="#633936"/><circle cx="57" cy="256" r="7" stroke="#f0aca3" stroke-width="2"/><path d="m62 261 5 5" stroke="#f0aca3" stroke-width="2" stroke-linecap="round"/><rect x="86" y="248" width="70" height="6" rx="3" fill="#e2cfcb"/><rect x="86" y="262" width="46" height="5" rx="2.5" fill="#987e79"/></g>
+<circle cx="354" cy="56" r="3" fill="#e59b91"/><path d="M354 40v8m0 16v8m-16-16h8m16 0h8" stroke="#e59b91" stroke-opacity=".65" stroke-linecap="round"/></svg></div></div></section>
+<div class="capabilities"><div class="wrap"><span>Development</span><span>Visibility</span><span>Media</span><span>Strategy</span></div></div>
+<section id="services" class="block"><div class="wrap"><div class="section-intro"><div><div class="eyebrow">What we do</div><h2>Web development, SEO &amp; digital marketing.</h2></div><p>From the technology behind your business to the way people discover it, we help connect the pieces.</p></div><div class="services-grid"><article class="service"><div class="service-top"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-14-4 16"/></svg><span>01</span></div><h3>Software development</h3><p>Custom web and mobile applications built around your business needs, with a focus on reliability and scalability.</p></article>
+<article class="service"><div class="service-top"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5M8 11l2 2 4-4"/></svg><span>02</span></div><h3>Search engine optimization</h3><p>Improve search visibility and attract relevant organic traffic through a data-driven SEO strategy.</p></article>
+<article class="service"><div class="service-top"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h4l10 5V5L8 10H4Zm4 4 2 6h3m7-10 2-2m-2 6 2 2"/></svg><span>03</span></div><h3>Media relations</h3><p>Connect your brand with the right audiences and build a stronger, more credible media presence.</p></article>
+<article class="service"><div class="service-top"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19h18M5 15l5-5 4 3 6-8m-5 0h5v5"/></svg><span>04</span></div><h3>Digital marketing</h3><p>Reach the people who matter through targeted campaigns, thoughtful strategy and actionable analytics.</p></article>
+<article class="service"><div class="service-top"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.1m3 0h.1M8 14h8m-8 3h5"/></svg><span>05</span></div><h3>Web development & hosting</h3><p>Build a better website and keep it running with dependable hosting and server management.</p></article>
+<article class="service"><div class="service-top"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6m-5 3h4M8 15a7 7 0 1 1 8 0l-1 3H9l-1-3Z"/><path d="M12 7v4m-2-2h4"/></svg><span>06</span></div><h3>Business consulting</h3><p>Solve complex challenges, improve operations and develop a practical strategy for sustainable growth.</p></article></div></div></section>
+<section id="about" class="block about"><div class="wrap about-grid"><div><div class="eyebrow">About Swift Miller</div><h2>Technical expertise. A business-first approach.</h2></div><div class="about-copy"><p>Swift Miller LLC combines technical expertise and creative thinking to help businesses improve their digital presence. We start with your needs and goals, then shape a solution that makes sense for your business.</p><p>We believe in lasting partnerships, practical strategies and ongoing support as your business evolves.</p><ul class="principles"><li>Solutions tailored to your business</li><li>Thoughtful strategy and implementation</li><li>Long-term collaboration</li></ul></div></div></section>
+<section id="contact" class="contact"><div class="wrap contact-panel"><div><div class="eyebrow">Get in touch</div><h2>What's your next move?</h2><p>Tell us what you're working on or what you'd like to improve. We'd love to hear from you.</p></div><div class="contact-actions"><a class="button" href="mailto:contact@swiftmiller.com">Email Swift Miller <span aria-hidden="true">↗</span></a><a class="contact-email" href="mailto:contact@swiftmiller.com">contact@swiftmiller.com</a></div></div></section>
+</main>
+<footer><div class="wrap footer-grid"><a class="brand" href="#home"><span class="brand-dot" aria-hidden="true"></span>Swift Miller</a><p>© <span id="current-year">2026</span> Swift Miller LLC. All rights reserved.</p><a href="https://www.linkedin.com/company/swift-miller-llc">LinkedIn <span aria-hidden="true">↗</span></a></div></footer>
+<script>
+const toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('#navigation');
+function closeMenu(){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false')}
+toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open))});
+nav.addEventListener('click',event=>{if(event.target.closest('a'))closeMenu()});
+document.addEventListener('keydown',event=>{if(event.key==='Escape'&&nav.classList.contains('open')){closeMenu();toggle.focus()}});
+document.documentElement.classList.add('js');
+document.querySelector('#current-year').textContent=new Date().getFullYear();
+</script>
+</body>
 </html>
